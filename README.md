@@ -1,16 +1,26 @@
-## Hi there 👋
+hey, i'm mustafa 👋
 
-<!--
-**mustafoolery/mustafoolery** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i design and build websites from bangalore. i run bookwala digitals, where i help businesses get online properly: sites that look good, load fast and actually show up when people search.
 
-Here are some ideas to get you started:
+what i do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+website design & development (mostly framer)
+SEO and AEO, so you show up on google and in AI answers
+custom business software: dues trackers, stock alerts, quote systems, that kind of thing
+
+currently working on
+
+framer components, templates and plugins
+claude skills
+custom business software
+learning backend and systems engineering so the software side gets a lot more serious
+posting the whole process on X, wins and mistakes included
+
+find me
+
+portfolio → mustafoolery.framer.website
+X → @mustafoolery
+linkedin → bymustafa-bookwala
+instagram → @mustafoolery
+
+need a website or a tool for your business? DMs are open.
